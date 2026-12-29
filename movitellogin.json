@@ -1,0 +1,100 @@
+[
+  {
+    "id": "208648533d0bde97",
+    "username": "Abelardo",
+    "password": "Abelardo",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "464a7de432b7920a",
+    "username": "babu",
+    "password": "babu",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "e72074b7c610bbb0",
+    "username": "Tevinho",
+    "password": "Tevinho",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "c63c03d19c6ea11c",
+    "username": "Novato",
+    "password": "Novato",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "8060d2d8fb99d5af",
+    "username": "Adelino",
+    "password": "Adelino",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "be358d4754c5ad49",
+    "username": "hobjana",
+    "password": "hobjana",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "912b658334b896ce",
+    "username": "hobjana2",
+    "password": "hobjana2",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "27de022eea2be413",
+    "username":"Abelardo",
+    "password": "Abelardo",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "8b994e18cb8866fc",
+    "username": "Socorro",
+    "password": "Socorro",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "1729cfb055a94bd1",
+    "username": "Dany",
+    "password": "199600",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "7fcd90a5c64068fb",
+    "username": "Aminudine",
+    "password": "Juma",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "6d95fal7c7e40bea",
+    "username": "dpmods",
+    "password": "dpmods",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "6d95fal7c7e40bea",
+    "username": "dpmods",
+    "password": "dpmods",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+  {
+    "id": "android_device_id_2",
+    "username": "user2",
+    "password": "pass2",
+    "expiresAt": "2025-11-30",
+    "allowOffline": false
+  }
+]
